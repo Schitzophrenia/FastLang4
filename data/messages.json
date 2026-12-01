@@ -1,0 +1,5182 @@
+[
+  {
+    "id": "bb0ca758555d2f0bef",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "こんにちは！今日は日本語のテストがありました。",
+    "ts": 1793884140000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e1ac3dde89bc342e8c",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "お疲れさまでした！どうでしたか？",
+    "ts": 1793884397281,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a5cf6cf87f1286c359",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "ちょっとむずかしかったです。でも、たのしかったです。",
+    "ts": 1793884427002,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2359fcdd29c311b4da",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "結果が出たら教えてくださいね。",
+    "ts": 1793884587714,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "22157c253c803e34bf",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "はい、そうします。ありがとうございます、Kenjiさん。",
+    "ts": 1793884618175,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "27611f56608aba055f",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "どういたしまして！またいつでも話しましょう。",
+    "ts": 1793884830837,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bab1c30d02c08603d6",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Shall we switch to English now? Now it's my turn to practise 😄",
+    "ts": 1793885130837,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "df199985161ebcc52a",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "Of course, let's do it!",
+    "ts": 1793885190837,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "db8620bd8ea3405f7f",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Hello Sophie! Nice to meet you. My name is Kenji. I am learning English since one year.",
+    "ts": 1793885469937,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0dacb3e946e66652d5",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "Hi Kenji! Great to meet you 😊 Small tip: we say \"I've been learning English for a year.\" Your English is already really good!",
+    "ts": 1793885562346,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4c7e026d6af146073d",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Thank you! \"I have been learning English for one year.\" Right?",
+    "ts": 1793885714920,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d51d83964445184423",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "Perfect! What made you start learning?",
+    "ts": 1793885834333,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "10461140fecdde6ca8",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "I want to travel and I want a job in international company.",
+    "ts": 1793886101167,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b8e7fb4421f49d163f",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "Nice goals! Just a tiny fix: \"an international company\". Where would you like to travel first?",
+    "ts": 1793886133609,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "de33e6a7bd8b904b36",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Maybe London. And you, what do you do?",
+    "ts": 1793886278282,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ee17f0168209c22af8",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "I work in a bookshop and I'm studying in my free time too. We can help each other 😄",
+    "ts": 1793886336738,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f037729adffb6fd643",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Yes, that is great idea!",
+    "ts": 1793886468808,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "55bfa1b9f48943bcb8",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "\"That's a great idea!\" — you're nearly there. Talk tomorrow?",
+    "ts": 1793886682783,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "65a78a4d5ea6c748f0",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Yes, see you tomorrow!",
+    "ts": 1793886781436,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cc80ceba1e72b05da7",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "Kenjiさん、日本の食べ物で何がいちばん有名ですか？",
+    "ts": 1793889960000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fd43f7fc5b557f7645",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "やっぱり寿司とラーメンだと思います。Yerlanさんは食べたことがありますか？",
+    "ts": 1793890141845,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "086b1026cddf495cf0",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "すしはあります。ラーメンはまだです。",
+    "ts": 1793890308610,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ab39fd35fe397c89da",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "ぜひ食べてみてください。味噌ラーメンがおすすめですよ。",
+    "ts": 1793890582586,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "646ea29ed366f57531",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "みそラーメン、メモします！",
+    "ts": 1793890681745,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3d3531aa9b82fb965c",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "「味噌」の漢字、覚えていますか？",
+    "ts": 1793890881371,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ad9563846045dd9148",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "いいえ、まだです。むずかしいですか？",
+    "ts": 1793891086244,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "df3e8a621292471b4b",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "少し難しいですが、毎日書けば大丈夫です。",
+    "ts": 1793891166435,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "21ac4f3a41545b7cb3",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "がんばります！",
+    "ts": 1793891403524,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "26642a37d7dc206369",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "Thanks for the practice, Kenji! In my language we say \"Рахмет\" 😊",
+    "ts": 1793891643524,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "850b164cdf060fc974",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "Anytime, Yerlan! Talk soon 👋",
+    "ts": 1793891883524,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "668a7ccdafffd8110b",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "Ieri ho andato al cinema con un amico.",
+    "ts": 1793986560000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e3df06fc465ada1ea1",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "Che bello! Piccola correzione: \"Ieri sono andato al cinema\". Con \"andare\" si usa \"essere\", non \"avere\".",
+    "ts": 1793986752255,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ca743b82e92eeb991e",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "Ah, capito! Ieri sono andato al cinema.",
+    "ts": 1793987021905,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f3de7db9ea3e0ac2ed",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "Perfetto! Che film avete visto?",
+    "ts": 1793987096709,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "aee80cfaf196dd4891",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "Un film italiano, ma non ho capito tutto.",
+    "ts": 1793987201259,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "35e06c40b41e96aae1",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "Succede, non preoccuparti. Con i sottotitoli aiuta molto!",
+    "ts": 1793987462561,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a3e144f5c61455601f",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "Sì, la prossima volta uso i sottotitoli.",
+    "ts": 1793987527996,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4e5001b16408db9b2e",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "Ottima idea 👍",
+    "ts": 1793987813720,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e0b0762da962839198",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+    "ts": 1793987993720,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f75ba0569d7257be3e",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "Of course, let's do it!",
+    "ts": 1793988173720,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "403bb11bfa0cd37a05",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "おはようございます！",
+    "ts": 1793988435772,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3e03b2a7c25afc0420",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "おはようございます！今日は早いですね。",
+    "ts": 1793988535331,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "56775f146e3a8e8eeb",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "はい、毎朝六時に起きます。そして、コーヒーを飲みます。",
+    "ts": 1793988691657,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "662c62d2a21c6cda1b",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "素晴らしいです！「六時に起きます」はとても自然ですよ。",
+    "ts": 1793988933413,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7fc0378c034be2d696",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "仕事の前に、30分日本語を勉強します。",
+    "ts": 1793989064464,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0b2e53ae02a059f686",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "すごい！毎日続けるのが大事ですよ。",
+    "ts": 1793989182904,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "334b415181ecc4b3df",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "ありがとうございます。きょうもがんばります。",
+    "ts": 1793989333188,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "df550b0cdca27696b1",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "d0cb17aa-b809-4e5a-b98e-7dab5df8a9ad",
+    "text": "私もがんばります！",
+    "ts": 1793989598127,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c0a05d2a28f031663d",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "週末は何をしましたか？",
+    "ts": 1794071520000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5ec86c51e0f11b7f81",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "土曜日に友だちと映画を見ます。",
+    "ts": 1794071816694,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8ff8b9a592abe0c4c1",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。",
+    "ts": 1794072124744,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1c4d42aa8a529064c8",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "あ、見ました！映画はおもしろかったです。",
+    "ts": 1794072250455,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d3d104fc84fa33438b",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "完璧です！どんな映画でしたか？",
+    "ts": 1794072336688,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bdbb1eb6cafef817d6",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "アニメの映画です。とてもきれいでした。",
+    "ts": 1794072596953,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4de6d8cd95fc470a92",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "日本のアニメですか？",
+    "ts": 1794072818529,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5611844bf771a74717",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "はい、そうです。日本のアニメがだいすきです。",
+    "ts": 1794073081376,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a912d0184595609ca5",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "うれしいです😊 おすすめを教えましょうか？",
+    "ts": 1794073332824,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fbf9f759df04d6126f",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "はい、おねがいします！",
+    "ts": 1794073605654,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ab7a398bf86eb59efe",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Thanks for the practice, Mio! In my language we say \"Спасибо\" 😊",
+    "ts": 1794073905654,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "febfeb4d63552f37ea",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "Anytime, Nikita! Talk soon 👋",
+    "ts": 1794074025654,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ae0ad239574a3272e1",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "Takumiさん、日本の食べ物で何がいちばん有名ですか？",
+    "ts": 1794158400000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "faca73214d82bc6e19",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "やっぱり寿司とラーメンだと思います。Nikitaさんは食べたことがありますか？",
+    "ts": 1794158563233,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1f75f75dceef36081a",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "すしはあります。ラーメンはまだです。",
+    "ts": 1794158872166,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4fe013ff1c21ab1961",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "ぜひ食べてみてください。味噌ラーメンがおすすめですよ。",
+    "ts": 1794158957694,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e21968d7017d38d5ad",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "みそラーメン、メモします！",
+    "ts": 1794159144977,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "da8e70a02cec9a7aa3",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "「味噌」の漢字、覚えていますか？",
+    "ts": 1794159415400,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0186084351f5d981dc",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "いいえ、まだです。むずかしいですか？",
+    "ts": 1794159594690,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "812282092fb2c2dbdd",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "少し難しいですが、毎日書けば大丈夫です。",
+    "ts": 1794159782088,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "549da950e0211989e9",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "がんばります！",
+    "ts": 1794160091751,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e2dc1884564266770f",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "Thanks for the practice, Takumi! In my language we say \"Спасибо\" 😊",
+    "ts": 1794160331751,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d0135c29cffd14d9d2",
+    "conv": "32ace60b-94cf-4109-aa9e-50c34a947a36:6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "6c55ec7a-d213-480c-a04c-f612d3ffea39",
+    "text": "Anytime, Nikita! Talk soon 👋",
+    "ts": 1794160811751,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "edfe6ebd53844c657d",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Hey Marco, how was your weekend?",
+    "ts": 1794320760000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6894be8526ce4b65c8",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Hi Noah! It was good. On Saturday I go to the mountains with my friends.",
+    "ts": 1794320960891,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1b6d058c13233c9812",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Sounds amazing! Quick note: \"I went to the mountains\" — \"go\" is irregular: go, went, gone.",
+    "ts": 1794321174057,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5a8f889786174919ae",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Ah, I went to the mountains. We were walking five hours!",
+    "ts": 1794321265427,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "50cb189974dc150483",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Five hours, wow! You could also say \"we walked for five hours\". Was the weather nice?",
+    "ts": 1794321371845,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "99483330e1eba7e5c1",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Yes, sunny but very cold in the top.",
+    "ts": 1794321408547,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5d6e7ad11bcbf7ed77",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "\"At the top\" 🙂 Did you take photos?",
+    "ts": 1794321433377,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6529853a8aae2f07da",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Of course! I will send you one later.",
+    "ts": 1794321454209,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0a31d010fe6079f0f3",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Please do! I'd love to see it.",
+    "ts": 1794321644171,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8816001698f1c1489b",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Shall we switch to Italian now? Now it's my turn to practise 😄",
+    "ts": 1794321824171,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "37f8dcb7d162148883",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Of course, let's do it!",
+    "ts": 1794322004171,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f5fe1283351115307f",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Che musica ti piace, Marco?",
+    "ts": 1794322113518,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7d90b9a0b5ebc3ace9",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Mi piace il pop italiano, ma anche un po' di rock. E a te?",
+    "ts": 1794322252705,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "42f1fe38d3079979c9",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "A me piace la musica classica. Suono il pianoforte.",
+    "ts": 1794322368918,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5e2d66015e0a66e154",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Che bello! Da quanto tempo suoni?",
+    "ts": 1794322406248,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5f056910379c7da038",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Suono da dieci anni.",
+    "ts": 1794322487531,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7f7ad7d333e2ab94bb",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Complimenti! \"Suono il pianoforte da dieci anni\": usi già benissimo il presente con \"da\".",
+    "ts": 1794322558045,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "471d7d9c233b263c78",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Grazie mille, sei gentile!",
+    "ts": 1794322821104,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b040f540d677d6816c",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Figurati, è la verità 😊",
+    "ts": 1794323074475,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cbbf394600a6e5e7f0",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "text": "週末は何をしましたか？",
+    "ts": 1794590340000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f00f2b3573b913231d",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "土曜日に友だちと映画を見ます。",
+    "ts": 1794590653242,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6ac215eb119d289031",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "text": "いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。",
+    "ts": 1794590840875,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b5c88b1361d49b13de",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "あ、見ました！映画はおもしろかったです。",
+    "ts": 1794591111631,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b4c73168c7d721bfdd",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "text": "完璧です！どんな映画でしたか？",
+    "ts": 1794591397170,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d1aa45d7852b3b4435",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "アニメの映画です。とてもきれいでした。",
+    "ts": 1794591611517,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a5ca5d0adfd39dea4f",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "text": "日本のアニメですか？",
+    "ts": 1794591858977,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "57830e2295f89c2ee3",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "はい、そうです。日本のアニメがだいすきです。",
+    "ts": 1794592091674,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ec107d77da3fc0060d",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "text": "うれしいです😊 おすすめを教えましょうか？",
+    "ts": 1794592217817,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c4c703255ef5942605",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "はい、おねがいします！",
+    "ts": 1794592278490,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6ef6cdc7f75195ff9c",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "to": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "text": "Thanks for the practice, Kenji! In my language we say \"Спасибо\" 😊",
+    "ts": 1794592758490,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "411cc4de8395d8656f",
+    "conv": "108c4fc1-c0b5-44a4-88a1-8099476a5703:681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "from": "108c4fc1-c0b5-44a4-88a1-8099476a5703",
+    "to": "681e4cd4-906c-47fe-88ba-c3af024960bb",
+    "text": "Anytime, Artem! Talk soon 👋",
+    "ts": 1794592938490,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b429adbe949614202d",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "Sakuraさんの趣味は何ですか？",
+    "ts": 1794839580000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6ca3740fffc550372e",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "text": "私の趣味は写真と散歩です。Zarinaさんは？",
+    "ts": 1794839896562,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1b4e68e10555aa9451",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "わたしのしゅみは音楽をききます。",
+    "ts": 1794839957093,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ba8260eb9942e7036a",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "text": "「音楽を聞くことです」と言うと、もっと自然ですよ。",
+    "ts": 1794840021903,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "41c2d0f40abaf76a28",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "音楽を聞くことです。ありがとうございます！",
+    "ts": 1794840333651,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e1c157df7eaa488835",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "text": "どんな音楽が好きですか？",
+    "ts": 1794840564392,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e5cd54332332eb2f79",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "ロックとジャズが好きです。",
+    "ts": 1794840686422,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "53f84655bf0c3fde22",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "text": "いいですね！私もジャズが好きです。",
+    "ts": 1794840860181,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8d975576da63a8c367",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "こんど、おすすめのバンドをおしえてください。",
+    "ts": 1794841004662,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3f9165de49ae287ffd",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "text": "もちろん！",
+    "ts": 1794841280062,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "305bc2295c37e72d0e",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "Thanks for the practice, Sakura! In my language we say \"Рахмет\" 😊",
+    "ts": 1794841760062,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b71885e3a8fd840cd7",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "85ea0843-cc1d-4ee7-ab12-457d4b510dcb",
+    "text": "Anytime, Zarina! Talk soon 👋",
+    "ts": 1794842180062,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a1f72ff6c0f9cb6c2d",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Do you play any instrument, Olivia?",
+    "ts": 1794920160000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bc4d8c20f80b3faee2",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "I play guitar, badly 😄 Do you?",
+    "ts": 1794920411347,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8fcf435b2601b268a2",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "I play piano from childhood.",
+    "ts": 1794920440234,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ed9eccf20908a919e0",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "\"Since childhood\" — nice! Do you have a favourite composer?",
+    "ts": 1794920723915,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f151513c49274d90cb",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Chopin, I think. His music is very calm.",
+    "ts": 1794920982384,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0e0c123a92e2ef6039",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Beautiful choice. Could you recommend a piece for me to listen to?",
+    "ts": 1794921047483,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "29b165ac001eb2dac9",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Try Nocturne in E flat, it is my favourite.",
+    "ts": 1794921365247,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "be03e33d21aa3cb4a7",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Adding it to my playlist right now 🎶",
+    "ts": 1794921508993,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b05462688ba4871eb0",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "I hope you like it!",
+    "ts": 1794921571386,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "483b56d29fcce16926",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "I'm sure I will.",
+    "ts": 1794921653930,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "62d012cf5b6de08329",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Thanks for the practice, Olivia! In my language we say \"Спасибо\" 😊",
+    "ts": 1794921953930,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "149732de1b112fec1b",
+    "conv": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca:dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Anytime, Ivan! Talk soon 👋",
+    "ts": 1794922013930,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bb51133ff95c4a2cdc",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Do you play any instrument, Sophie?",
+    "ts": 1794929520000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2e0cd11e2357b45144",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "text": "I play guitar, badly 😄 Do you?",
+    "ts": 1794929816083,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c19eb1295b79d17c16",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "I play piano from childhood.",
+    "ts": 1794929959436,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5a3e9070cec91b539f",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "text": "\"Since childhood\" — nice! Do you have a favourite composer?",
+    "ts": 1794930175845,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0dccc34d1cccf221bd",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Chopin, I think. His music is very calm.",
+    "ts": 1794930441748,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cff0ed8a8f9ed4d0a3",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "text": "Beautiful choice. Could you recommend a piece for me to listen to?",
+    "ts": 1794930658712,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fd5a3468133f1d17b8",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Try Nocturne in E flat, it is my favourite.",
+    "ts": 1794930899217,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "604233327997bfc2b3",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "text": "Adding it to my playlist right now 🎶",
+    "ts": 1794931082054,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8106edaed3ec7e8736",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "I hope you like it!",
+    "ts": 1794931306954,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "af342fd8bf45161ea2",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "text": "I'm sure I will.",
+    "ts": 1794931530917,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f02ac01e6e9eb16f21",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "to": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "text": "Thanks for the practice, Sophie! In my language we say \"Спасибо\" 😊",
+    "ts": 1794931830917,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "24e4009bf88c83c899",
+    "conv": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe:a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "from": "53a2d962-3e87-45f2-a4bf-a365dde7ddbe",
+    "to": "a32e3810-c7ca-410b-8228-2337dbf3e266",
+    "text": "Anytime, Olga! Talk soon 👋",
+    "ts": 1794932130917,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d94998101077a4ecdd",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Hello Olivia! Nice to meet you. My name is Ren. I am learning English since one year.",
+    "ts": 1795123740000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fba6e6823deff79b8c",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "Hi Ren! Great to meet you 😊 Small tip: we say \"I've been learning English for a year.\" Your English is already really good!",
+    "ts": 1795124017591,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ecc988fc9766b1d93e",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Thank you! \"I have been learning English for one year.\" Right?",
+    "ts": 1795124251146,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ed8915cce958605758",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "Perfect! What made you start learning?",
+    "ts": 1795124437685,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a1b441c1381db73723",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "I want to travel and I want a job in international company.",
+    "ts": 1795124541636,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2b19744da3b88c079f",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "Nice goals! Just a tiny fix: \"an international company\". Where would you like to travel first?",
+    "ts": 1795124569764,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8fa161cff5c17f4f26",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Maybe London. And you, what do you do?",
+    "ts": 1795124773939,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "34daee3314bb20e4c2",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "I work in a bookshop and I'm studying in my free time too. We can help each other 😄",
+    "ts": 1795124945396,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f0f292425934ac3c3f",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Yes, that is great idea!",
+    "ts": 1795124975039,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ab085ad2a5a8067808",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "\"That's a great idea!\" — you're nearly there. Talk tomorrow?",
+    "ts": 1795125033320,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fbd049aaba3c068dc1",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Yes, see you tomorrow!",
+    "ts": 1795125314990,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b34b95cd6dc36fef50",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+    "ts": 1795125494990,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a1734e2b894a64af14",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Of course, let's do it!",
+    "ts": 1795125554990,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5cd3d07b5f76419d95",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "Renさんの趣味は何ですか？",
+    "ts": 1795125865821,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5080e5f423571edbcb",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "私の趣味は写真と散歩です。Oliviaさんは？",
+    "ts": 1795126047267,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d564f2e8dabfb210f5",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "わたしのしゅみは音楽をききます。",
+    "ts": 1795126331770,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f58efe56ee4d1e8d5a",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "「音楽を聞くことです」と言うと、もっと自然ですよ。",
+    "ts": 1795126533293,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1f8422bafd642f70fc",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "音楽を聞くことです。ありがとうございます！",
+    "ts": 1795126723854,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "758f21ababf8018682",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "どんな音楽が好きですか？",
+    "ts": 1795127036488,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4c66c434963b5d1854",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "ロックとジャズが好きです。",
+    "ts": 1795127085436,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "da16e438efedcb19f9",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "いいですね！私もジャズが好きです。",
+    "ts": 1795127246942,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4cb414a8ee20a4fbba",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "こんど、おすすめのバンドをおしえてください。",
+    "ts": 1795127343429,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a625b10f04827b72ad",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "もちろん！",
+    "ts": 1795127635843,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "28bc4a4e4d5f598d52",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Qual è il tuo piatto preferito, Davide?",
+    "ts": 1795184820000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "94c1119a0306576ff1",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "Sicuramente la lasagna della nonna! E il tuo?",
+    "ts": 1795185132995,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7c04d04d35ac56bc6e",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Mi piace molto la pizza margherita.",
+    "ts": 1795185401792,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8b69aa22550ff0093c",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "Classica e sempre buona! Sai che in Italia non si mette l'ananas? 😂",
+    "ts": 1795185540449,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f200bd27f2c822f689",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Lo so, lo so! Non lo faccio mai.",
+    "ts": 1795185722738,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "62d19ed7a4cd8a1fe7",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "Bravo! Un'altra regola: il cappuccino si beve solo la mattina.",
+    "ts": 1795185755534,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1098b2a7012243ac55",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Davvero? Io lo bevo anche dopo cena!",
+    "ts": 1795185941906,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a36beb13d0cd522307",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "Allora al bar ti guarderebbero male 😄",
+    "ts": 1795186107856,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "88dc827c168f3b78e5",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Ahah, imparo qualcosa di nuovo ogni giorno!",
+    "ts": 1795186405613,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "331c01373d45447005",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+    "ts": 1795186705613,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4a594ed8af48c26e5c",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Of course, let's do it!",
+    "ts": 1795186885613,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fda9cb2358dbf5e78a",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "はじめまして、Davideです。日本語を勉強しています。",
+    "ts": 1795187011974,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5a294fd49071a7a167",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "はじめまして！Sakuraです。よろしくお願いします😊",
+    "ts": 1795187055546,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "87050e88a3fe80efbd",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "よろしくお願いします。わたしは大学生です。",
+    "ts": 1795187125230,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9dfb23d98703ef0a83",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "そうなんですね！何を勉強していますか？",
+    "ts": 1795187276536,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7e701fccde3e89a286",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "コンピューターを勉強しています。Sakuraさんは？",
+    "ts": 1795187422407,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "28e97b255d693e12b6",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "私は会社員です。IT関係の仕事をしています。",
+    "ts": 1795187498750,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ca2ddb64cbbb4a4c0c",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "すごいですね！日本語はむずかしいですが、おもしろいです。",
+    "ts": 1795187642426,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cf1318fa5c48f4227c",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。",
+    "ts": 1795187712733,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "dbdaa864e3c3b76e6a",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "ありがとうございます。漢字をもっと勉強します。",
+    "ts": 1795187758092,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9207b8f72b39eff79e",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "頑張ってください！応援しています。",
+    "ts": 1795187887203,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "df33604c26dd31336c",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Ciao Davide! Mi chiamo Aliya. Studio italiano da sei mesi.",
+    "ts": 1795346940000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9ddaa51860dade9e60",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Ciao Aliya! Piacere di conoscerti 😊 Il tuo italiano è già molto buono!",
+    "ts": 1795347095418,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0abdc387308110062d",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Che programmi hai per il weekend, Aliya?",
+    "ts": 1795347240000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ee4c0d03a1908e211e",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Grazie! Ma faccio ancora tanti errori.",
+    "ts": 1795347386041,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b63928b394e82c790c",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "text": "Sabato vado al mercato e domenica studio italiano.",
+    "ts": 1795347431362,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cdb911f91a75dcba6d",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Molto bene! Al mercato puoi anche parlare con i venditori, è un ottimo esercizio.",
+    "ts": 1795347612300,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1380fab3166c8cb206",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Sbagliando si impara! Perché hai deciso di studiare l'italiano?",
+    "ts": 1795347630123,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "62fa3b58a0efa10dd6",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Perché amo l'Italia e vorrei visitare Roma.",
+    "ts": 1795347815574,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "eadaacadcace3eae6d",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "text": "Hai ragione! Ma ho un po' di paura di sbagliare.",
+    "ts": 1795347921905,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2ecb22d9d72288bb1b",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Nessun problema, gli italiani apprezzano chi prova a parlare la loro lingua.",
+    "ts": 1795347979723,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "435a01ef323e33d6f7",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Bellissima idea! Ti consiglio anche Firenze e Bologna.",
+    "ts": 1795348016026,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4a3c6f54426a7bd802",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "text": "Grazie, mi dai coraggio!",
+    "ts": 1795348249405,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a85481841c3598cb6b",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Grazie per il consiglio. Tu sei di Roma?",
+    "ts": 1795348283008,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5f8a62675e993db135",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Poi raccontami com'è andata!",
+    "ts": 1795348287045,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9014351450c3402196",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "text": "Certo, ti scrivo domenica sera.",
+    "ts": 1795348439056,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fada10fa12e5e000a0",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "No, io sono di Milano, ma Roma è una città magnifica.",
+    "ts": 1795348600333,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "339e8aaa6eca61d4f4",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "text": "Thanks for the practice, Giulia! In my language we say \"Рахмет\" 😊",
+    "ts": 1795348619056,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "26cd194f2da85a8bf6",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Allora un giorno vengo a trovarti!",
+    "ts": 1795348656678,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7318782ecec769394f",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Volentieri! Ti faccio assaggiare il risotto 🍚",
+    "ts": 1795348777367,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3f7ba36ea8d80ea53b",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:ac07a045-e36b-4513-a34c-16555082dc07",
+    "from": "ac07a045-e36b-4513-a34c-16555082dc07",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Anytime, Aliya! Talk soon 👋",
+    "ts": 1795349039056,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6e0fdea8fb262de311",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "to": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "text": "Thanks for the practice, Davide! In my language we say \"Рахмет\" 😊",
+    "ts": 1795349077367,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1d45b377c9db26e7d4",
+    "conv": "0ada36f9-6874-4d79-9991-6b2bf9613a7b:79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "from": "79f8e7c5-a80d-43fc-8eb3-c3cc153ddd51",
+    "to": "0ada36f9-6874-4d79-9991-6b2bf9613a7b",
+    "text": "Anytime, Aliya! Talk soon 👋",
+    "ts": 1795349497367,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f3cdd85c06667886d3",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Ieri ho andato al cinema con un amico.",
+    "ts": 1795349880000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fb342c733543b14bde",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "text": "Che bello! Piccola correzione: \"Ieri sono andato al cinema\". Con \"andare\" si usa \"essere\", non \"avere\".",
+    "ts": 1795350127580,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4526ca29d93697f6d9",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Ah, capito! Ieri sono andato al cinema.",
+    "ts": 1795350191948,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5d7744a0390cedd435",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "text": "Perfetto! Che film avete visto?",
+    "ts": 1795350448239,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bb6adb8c660827281d",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Un film italiano, ma non ho capito tutto.",
+    "ts": 1795350627012,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2fc510207cd691102b",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "text": "Succede, non preoccuparti. Con i sottotitoli aiuta molto!",
+    "ts": 1795350843687,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1a588a3895948f53c3",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Sì, la prossima volta uso i sottotitoli.",
+    "ts": 1795350878059,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1b6d3d29ecff1ecf89",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "text": "Ottima idea 👍",
+    "ts": 1795350912751,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "52fdfd6dc9d68c6368",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Thanks for the practice, Chiara! In my language we say \"Рахмет\" 😊",
+    "ts": 1795351332751,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5166819918ff965475",
+    "conv": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "21208649-4ddb-4aa9-9a3f-ca21a7b2a260",
+    "text": "Anytime, Dias! Talk soon 👋",
+    "ts": 1795351392751,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "921c5a3d9815a7ca1f",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "はじめまして、Matteoです。日本語を勉強しています。",
+    "ts": 1795351920000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7f09ee820554a2a125",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "はじめまして！Mioです。よろしくお願いします😊",
+    "ts": 1795352102211,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ef73b2a98ec1aea4dc",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "よろしくお願いします。わたしは大学生です。",
+    "ts": 1795352144497,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d9cae847c571faabfc",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "そうなんですね！何を勉強していますか？",
+    "ts": 1795352232140,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "415c908f6f61ee4e64",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "コンピューターを勉強しています。Mioさんは？",
+    "ts": 1795352380608,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "154d13cfa9efedd869",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "私は会社員です。IT関係の仕事をしています。",
+    "ts": 1795352609293,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f149f5f3daba58ba43",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "すごいですね！日本語はむずかしいですが、おもしろいです。",
+    "ts": 1795352862491,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "322ff9f1b7890bcdca",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。",
+    "ts": 1795353093111,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "20db39d4b84067c23d",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "ありがとうございます。漢字をもっと勉強します。",
+    "ts": 1795353157157,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8113615c83635e5bce",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "頑張ってください！応援しています。",
+    "ts": 1795353330904,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "67380689aa9c90ae37",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "Shall we switch to Italian now? Now it's my turn to practise 😄",
+    "ts": 1795353570904,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "43eb2cd2f0767eaf96",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Of course, let's do it!",
+    "ts": 1795353810904,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e314a677a1b31548f4",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Che programmi hai per il weekend, Mio?",
+    "ts": 1795353939075,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "893102e00927ac3d37",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "Sabato vado al mercato e domenica studio italiano.",
+    "ts": 1795354174370,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b5fa1e38cca37be321",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Molto bene! Al mercato puoi anche parlare con i venditori, è un ottimo esercizio.",
+    "ts": 1795354274289,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c1bc47658accf059f1",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "Hai ragione! Ma ho un po' di paura di sbagliare.",
+    "ts": 1795354509138,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e3da453de97f501df3",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Nessun problema, gli italiani apprezzano chi prova a parlare la loro lingua.",
+    "ts": 1795354632398,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "55e3ced73d31f35f87",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "Grazie, mi dai coraggio!",
+    "ts": 1795354836324,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "949a5e7b029c664541",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Poi raccontami com'è andata!",
+    "ts": 1795354923187,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d4dfbf868b08e4da13",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "25c69876-acc6-4da8-9ce4-ec130c46c032",
+    "text": "Certo, ti scrivo domenica sera.",
+    "ts": 1795355012969,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f1758d9a4793da54a5",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "おはようございます！",
+    "ts": 1795364820000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bcd9404f003c17ff49",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "おはようございます！今日は早いですね。",
+    "ts": 1795364935825,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cc21e13625c6c67916",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "はい、毎朝六時に起きます。そして、コーヒーを飲みます。",
+    "ts": 1795365177520,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5c49d04f8cbcf2c1c8",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "素晴らしいです！「六時に起きます」はとても自然ですよ。",
+    "ts": 1795365330760,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ac36a07f86a1343296",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "仕事の前に、30分日本語を勉強します。",
+    "ts": 1795365580647,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ede81d6c671e5b438f",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "すごい！毎日続けるのが大事ですよ。",
+    "ts": 1795365796728,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "747fe816e46988dce6",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "ありがとうございます。きょうもがんばります。",
+    "ts": 1795365953951,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d1b8534fc7729f0553",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "私もがんばります！",
+    "ts": 1795365983742,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "dae4c45b83339aa1d8",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "Thanks for the practice, Yuki! In my language we say \"Рахмет\" 😊",
+    "ts": 1795366283742,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "79fb260cbc800a03d4",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "d3fa936e-04e1-4401-ab35-f684d31e8306",
+    "text": "Anytime, Yerlan! Talk soon 👋",
+    "ts": 1795366643742,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b033bc566185808156",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Yesterday I tried to cook pasta, but it was too salty 😅",
+    "ts": 1795432320000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "94e3d9f978e748aab2",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "text": "Haha, it happens to everyone! Did you taste it while cooking?",
+    "ts": 1795432427508,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "656057fab595a69c73",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "No, I forgot. Next time I will taste before.",
+    "ts": 1795432551767,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5d7472a280615df96a",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "text": "\"I'll taste it first\" or \"before serving\". Good plan!",
+    "ts": 1795432812529,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0347cb9d13684ef2c3",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "What is your favourite food?",
+    "ts": 1795433066100,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "695c63f4bd283e39c1",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "text": "Probably homemade pizza. And you?",
+    "ts": 1795433111686,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7deb1acc25f32d0cbf",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "I love plov. It's traditional dish from my country.",
+    "ts": 1795433240615,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "750dd326b64603e122",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "text": "Oh nice, I'd love to try it. \"A traditional dish\" — don't forget the little \"a\" 😉",
+    "ts": 1795433449489,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4db5f57c2d983e7b5c",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Maybe I teach you to cook it one day!",
+    "ts": 1795433703646,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ed5c2d3245bd9a9a1e",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "text": "Deal! \"Maybe I'll teach you\" — it would be great.",
+    "ts": 1795433947222,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "89b622aeb891fcdeb9",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "to": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "text": "Thanks for the practice, Olivia! In my language we say \"Рахмет\" 😊",
+    "ts": 1795434127222,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "09e9ac58bed7deb623",
+    "conv": "53ae80b3-60d0-4861-b066-f03d833d290e:b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "from": "b8dbca15-79c2-4d46-af73-c5aa60c7b0ca",
+    "to": "53ae80b3-60d0-4861-b066-f03d833d290e",
+    "text": "Anytime, Aigerim! Talk soon 👋",
+    "ts": 1795434427222,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3a42634955aca270e6",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "Aoiさん、日本の食べ物で何がいちばん有名ですか？",
+    "ts": 1795554960000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c89b7b5b22682c99c5",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "Yesterday I tried to cook pasta, but it was too salty 😅",
+    "ts": 1795554960000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7334fe00fc181e4907",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "やっぱり寿司とラーメンだと思います。Emilyさんは食べたことがありますか？",
+    "ts": 1795555106907,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6560cb5256d0f73aea",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "text": "Haha, it happens to everyone! Did you taste it while cooking?",
+    "ts": 1795555256500,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8c07bc4a4b78b12ebe",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "すしはあります。ラーメンはまだです。",
+    "ts": 1795555361475,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "473581f40aba9eae0f",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "No, I forgot. Next time I will taste before.",
+    "ts": 1795555385245,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "639928af582a248331",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "ぜひ食べてみてください。味噌ラーメンがおすすめですよ。",
+    "ts": 1795555655773,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "28f32912cfead5af7a",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "text": "\"I'll taste it first\" or \"before serving\". Good plan!",
+    "ts": 1795555663585,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ffcf4fadad778cbe52",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "What is your favourite food?",
+    "ts": 1795555867486,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0dab2f06d2bf0b1ef1",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "みそラーメン、メモします！",
+    "ts": 1795555945519,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b813317a4970667c3a",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "text": "Probably homemade pizza. And you?",
+    "ts": 1795556025959,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "01f15bd65dafc560f0",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "「味噌」の漢字、覚えていますか？",
+    "ts": 1795556029892,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "41461c05464e1c9812",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "I love plov. It's traditional dish from my country.",
+    "ts": 1795556122869,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "167543b03969958fa2",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "いいえ、まだです。むずかしいですか？",
+    "ts": 1795556137822,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "85d9c2673ad49cc767",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "少し難しいですが、毎日書けば大丈夫です。",
+    "ts": 1795556269353,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "efef6dff887fd5f95e",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "がんばります！",
+    "ts": 1795556337559,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cdf0afe7028f09e8f4",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "text": "Oh nice, I'd love to try it. \"A traditional dish\" — don't forget the little \"a\" 😉",
+    "ts": 1795556434820,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8112f4adb30e5818d5",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "Maybe I teach you to cook it one day!",
+    "ts": 1795556453367,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9764717ce000d431e0",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "text": "Deal! \"Maybe I'll teach you\" — it would be great.",
+    "ts": 1795556522502,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f70e71e1a6e81ccd28",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "Shall we switch to English now? Now it's my turn to practise 😄",
+    "ts": 1795556577559,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "51cb2538c8a296dfad",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "Of course, let's do it!",
+    "ts": 1795556757559,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "47a7b3a4f67732d429",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "Thanks for the practice, Emily! In my language we say \"Спасибо\" 😊",
+    "ts": 1795556822502,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8da4139b6598ca9f0f",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "Emily, I have an English exam next week and I am nervous.",
+    "ts": 1795556935941,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "661c1afb455aa6533e",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "8838449b-887c-4bf1-a4d9-cb2decf50ca1",
+    "text": "Anytime, Maria! Talk soon 👋",
+    "ts": 1795557062502,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1d9251aa7d3bcdeaec",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "Don't worry, you'll do fine! What part worries you most?",
+    "ts": 1795557106159,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b7d8f58cc8f5977488",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "Speaking. I forget words when I speak.",
+    "ts": 1795557184463,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9637b246ba775c97fa",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "Totally normal. When that happens, explain it another way: \"the thing you use to…\" People do it all the time.",
+    "ts": 1795557471422,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f39b1f15e66aa8978e",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "This is good trick! Can we practice speaking now?",
+    "ts": 1795557751409,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0f005338982bb9af5c",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "Of course. Describe your morning routine in 3-4 sentences.",
+    "ts": 1795557891236,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1090623f2a03abda43",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.",
+    "ts": 1795558060576,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "776e5e087b1f212fc9",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "Very clear! Only one fix: \"I arrive at nine\" — no \"am\". Great job!",
+    "ts": 1795558092534,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "394fe13ba91f9d6886",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "to": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "text": "Thank you so much, Emily! 🙏",
+    "ts": 1795558268488,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5165380253ba6e61dd",
+    "conv": "05c4faca-ba56-46bd-9036-3b14f2cd3873:2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "from": "05c4faca-ba56-46bd-9036-3b14f2cd3873",
+    "to": "2084ef6c-0b77-4c85-b8db-a1e6f9678a29",
+    "text": "Anytime. Good luck next week!",
+    "ts": 1795558397596,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f11e1846f6d72f8d7c",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "Yesterday I tried to cook pasta, but it was too salty 😅",
+    "ts": 1795562700000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a1b034bc833ec351c3",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "Liam, can you recommend me a film in English for practice?",
+    "ts": 1795562700000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7c186536493fd8b961",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "Haha, it happens to everyone! Did you taste it while cooking?",
+    "ts": 1795562728072,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c1e40fd5a6e252770b",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?",
+    "ts": 1795562882676,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bdc719fc66d07db340",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "No, I forgot. Next time I will taste before.",
+    "ts": 1795563036248,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "33877db540357117a8",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "I like comedy. But I don't understand when they speak fast.",
+    "ts": 1795563098239,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "40d6f551cfa09fecf9",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "\"I'll taste it first\" or \"before serving\". Good plan!",
+    "ts": 1795563179000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4c7c51ff00196b2241",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.",
+    "ts": 1795563232915,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6fff87bcaf127b3756",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "What is your favourite food?",
+    "ts": 1795563237473,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "52dad8705158f875eb",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "Shadowing, I will try. Which series is good?",
+    "ts": 1795563355509,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "61c985dec9816411b5",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "Probably homemade pizza. And you?",
+    "ts": 1795563374610,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "586ad227c94542a088",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "I love plov. It's traditional dish from my country.",
+    "ts": 1795563633667,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fddda708b1b030debe",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "\"Friends\" is a classic for learners, the language is everyday and clear.",
+    "ts": 1795563642878,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7dbae3f5f1daf29836",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "Thanks! Tonight I watch first episode.",
+    "ts": 1795563662918,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "05febcddda6f557448",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "Oh nice, I'd love to try it. \"A traditional dish\" — don't forget the little \"a\" 😉",
+    "ts": 1795563837316,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1a772ccdf73c4746a4",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "\"I'll watch the first episode tonight.\" Let me know how it goes!",
+    "ts": 1795563896811,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c3dc42a985b6a82667",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "Maybe I teach you to cook it one day!",
+    "ts": 1795563910768,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "dd787cead55b9fd371",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "Deal! \"Maybe I'll teach you\" — it would be great.",
+    "ts": 1795564115935,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cf3d075159bdd9a189",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "Thanks for the practice, Liam! In my language we say \"Спасибо\" 😊",
+    "ts": 1795564136811,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fe62c8d16a36f8b323",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+    "ts": 1795564475935,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1623e117d324eb1683",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "Anytime, Dmitry! Talk soon 👋",
+    "ts": 1795564616811,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2d93656fb0c2157e62",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "Of course, let's do it!",
+    "ts": 1795564715935,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "533843ea6df1d81fff",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "週末は何をしましたか？",
+    "ts": 1795564737766,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "150695a4eb9c4536d3",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "土曜日に友だちと映画を見ます。",
+    "ts": 1795564829656,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5f476311ab1a25338f",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。",
+    "ts": 1795565032133,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "809f87a770550d135d",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "あ、見ました！映画はおもしろかったです。",
+    "ts": 1795565273082,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "710ed0f6324e03119e",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "完璧です！どんな映画でしたか？",
+    "ts": 1795565582287,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "230ae0c0312c22e56d",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "アニメの映画です。とてもきれいでした。",
+    "ts": 1795565626104,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d952c2582990941220",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "日本のアニメですか？",
+    "ts": 1795565905946,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2381fef5627788a0d9",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "はい、そうです。日本のアニメがだいすきです。",
+    "ts": 1795565946758,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fb910fb74a623030d6",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "うれしいです😊 おすすめを教えましょうか？",
+    "ts": 1795566212945,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6bcb635c5d0f18e3c2",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:614344cf-3d72-418b-b548-055114301b8a",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "はい、おねがいします！",
+    "ts": 1795566402277,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3eeb3681e98322271b",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "はじめまして、Jackです。日本語を勉強しています。",
+    "ts": 1795709580000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "81143ec11a041a1829",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "はじめまして！Sakuraです。よろしくお願いします😊",
+    "ts": 1795709717704,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "39192fcd2d42c87df7",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "よろしくお願いします。わたしは大学生です。",
+    "ts": 1795709826022,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "16f0c080e01ac7fde3",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "そうなんですね！何を勉強していますか？",
+    "ts": 1795709970578,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d6e11fa26a430c81d8",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "コンピューターを勉強しています。Sakuraさんは？",
+    "ts": 1795710106545,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "356f1036275f8d3fd0",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "私は会社員です。IT関係の仕事をしています。",
+    "ts": 1795710350143,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c022b1220d0b61f036",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "すごいですね！日本語はむずかしいですが、おもしろいです。",
+    "ts": 1795710417258,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "03a74dfc7ab7d67409",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。",
+    "ts": 1795710494511,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f5f3ae88f0994e3b86",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "ありがとうございます。漢字をもっと勉強します。",
+    "ts": 1795710595397,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c40085a341dab156d2",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "頑張ってください！応援しています。",
+    "ts": 1795710746103,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "324215bf85d7882fc4",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "text": "Thanks for the practice, Sakura! 😊",
+    "ts": 1795711226103,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fd021bc78c988a85a2",
+    "conv": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec:598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "from": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Anytime, Jack! Talk soon 👋",
+    "ts": 1795711706103,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6d4a14a51fc016b959",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "f095edb4-42da-4515-9b98-f54834680887",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Che musica ti piace, Marco?",
+    "ts": 1795712280000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "318db58766db917b17",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "f095edb4-42da-4515-9b98-f54834680887",
+    "text": "Mi piace il pop italiano, ma anche un po' di rock. E a te?",
+    "ts": 1795712322932,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c7efd7d146c266aa33",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "f095edb4-42da-4515-9b98-f54834680887",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "A me piace la musica classica. Suono il pianoforte.",
+    "ts": 1795712618549,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0e4c51b39e3bf1809e",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "f095edb4-42da-4515-9b98-f54834680887",
+    "text": "Che bello! Da quanto tempo suoni?",
+    "ts": 1795712754568,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7fb113c381b889b619",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "f095edb4-42da-4515-9b98-f54834680887",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Suono da dieci anni.",
+    "ts": 1795712964957,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7fb0d2aa67656feacb",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "f095edb4-42da-4515-9b98-f54834680887",
+    "text": "Complimenti! \"Suono il pianoforte da dieci anni\": usi già benissimo il presente con \"da\".",
+    "ts": 1795713031286,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fa3188f773e06a3450",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "f095edb4-42da-4515-9b98-f54834680887",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Grazie mille, sei gentile!",
+    "ts": 1795713288468,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "45bb99eb0c4a97bdda",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "f095edb4-42da-4515-9b98-f54834680887",
+    "text": "Figurati, è la verità 😊",
+    "ts": 1795713582719,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fcb50e1507a49877fa",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "f095edb4-42da-4515-9b98-f54834680887",
+    "to": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "text": "Thanks for the practice, Marco! In my language we say \"Спасибо\" 😊",
+    "ts": 1795713942719,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "245cb2d8c08b26fefd",
+    "conv": "9c7d9a95-a20b-4dbb-9154-00a4f8605325:f095edb4-42da-4515-9b98-f54834680887",
+    "from": "9c7d9a95-a20b-4dbb-9154-00a4f8605325",
+    "to": "f095edb4-42da-4515-9b98-f54834680887",
+    "text": "Anytime, Daria! Talk soon 👋",
+    "ts": 1795714302719,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8803b9d57fbdde1fb0",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Hello Chloe! Nice to meet you. My name is Timur. I am learning English since one year.",
+    "ts": 1795715940000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "da6c21ad829b4abd2e",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "Hi Timur! Great to meet you 😊 Small tip: we say \"I've been learning English for a year.\" Your English is already really good!",
+    "ts": 1795716228230,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "812eebd991278851c5",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Thank you! \"I have been learning English for one year.\" Right?",
+    "ts": 1795716313217,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "24b750cdf94cfd5731",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "Perfect! What made you start learning?",
+    "ts": 1795716526430,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d1550a5e68d4585687",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "I want to travel and I want a job in international company.",
+    "ts": 1795716548556,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4a14803f7b9553da3d",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "Nice goals! Just a tiny fix: \"an international company\". Where would you like to travel first?",
+    "ts": 1795716823587,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4f4d38d7bae8d67848",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Maybe London. And you, what do you do?",
+    "ts": 1795717075200,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "114057f0305e40d2d9",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "I work in a bookshop and I'm studying in my free time too. We can help each other 😄",
+    "ts": 1795717266862,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ef1b988ce7dedd8d4f",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Yes, that is great idea!",
+    "ts": 1795717357706,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0c22c4cccd22217c08",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "\"That's a great idea!\" — you're nearly there. Talk tomorrow?",
+    "ts": 1795717434073,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ea7c72b975ce6aa4a9",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Yes, see you tomorrow!",
+    "ts": 1795717650941,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7b636ff8d5ace07932",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Thanks for the practice, Chloe! In my language we say \"Рахмет\" 😊",
+    "ts": 1795718010941,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "84bea17f0a16fd13dd",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "Anytime, Timur! Talk soon 👋",
+    "ts": 1795718370941,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a3984fcdc700fa968a",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Hello Noah! Nice to meet you. My name is Dana. I am learning English since one year.",
+    "ts": 1795792800000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "daf8a49ce852b02fa6",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "text": "Hi Dana! Great to meet you 😊 Small tip: we say \"I've been learning English for a year.\" Your English is already really good!",
+    "ts": 1795793021264,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7961a62939f7e3adcd",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Thank you! \"I have been learning English for one year.\" Right?",
+    "ts": 1795793057118,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "520721c6a4e50c90a2",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "text": "Perfect! What made you start learning?",
+    "ts": 1795793348648,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "394e4b0aed2cc60e44",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "I want to travel and I want a job in international company.",
+    "ts": 1795793477269,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "08fdc8a74e4cfa0297",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "text": "Nice goals! Just a tiny fix: \"an international company\". Where would you like to travel first?",
+    "ts": 1795793602879,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "69d637a8db7c378b17",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Maybe London. And you, what do you do?",
+    "ts": 1795793807784,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "748cdee5fa22edaa45",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "text": "I work in a bookshop and I'm studying in my free time too. We can help each other 😄",
+    "ts": 1795793974361,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4d11dfbc663b89c355",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Yes, that is great idea!",
+    "ts": 1795794011997,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "65c7b93b291b37ff5a",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "text": "\"That's a great idea!\" — you're nearly there. Talk tomorrow?",
+    "ts": 1795794190327,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "caf3ab4a84ca80ea53",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Yes, see you tomorrow!",
+    "ts": 1795794322424,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3fc2278da783515ea2",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Thanks for the practice, Noah! In my language we say \"Рахмет\" 😊",
+    "ts": 1795794562424,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9999afa8f3f4b529ee",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "611ef8eb-e1aa-4293-93ee-30e9feb186b0",
+    "text": "Anytime, Dana! Talk soon 👋",
+    "ts": 1795794862424,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "242d272e59f047a90f",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Ciao Chiara! Mi chiamo Chloe. Studio italiano da sei mesi.",
+    "ts": 1795797120000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "982e419ef0c8dc0795",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Ciao Chloe! Piacere di conoscerti 😊 Il tuo italiano è già molto buono!",
+    "ts": 1795797387606,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "07eaf19d10262470ba",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Grazie! Ma faccio ancora tanti errori.",
+    "ts": 1795797592569,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2d6fd143ea0c2ecb57",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Sbagliando si impara! Perché hai deciso di studiare l'italiano?",
+    "ts": 1795797873513,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b5713ab8d6206b87e7",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Perché amo l'Italia e vorrei visitare Roma.",
+    "ts": 1795797934292,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e323b06f638e57325c",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Bellissima idea! Ti consiglio anche Firenze e Bologna.",
+    "ts": 1795798037406,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "195b5c3f38730ebcc8",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Grazie per il consiglio. Tu sei di Roma?",
+    "ts": 1795798260737,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7a6b477ffa05bcb36b",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "No, io sono di Milano, ma Roma è una città magnifica.",
+    "ts": 1795798513802,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6cb4b11ad4779b1da9",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Allora un giorno vengo a trovarti!",
+    "ts": 1795798562713,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d0ce7906a8e6a6663e",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Volentieri! Ti faccio assaggiare il risotto 🍚",
+    "ts": 1795798766682,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "48f926260067cbe16f",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Shall we switch to English now? Now it's my turn to practise 😄",
+    "ts": 1795799006682,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "96eb2049f3a97b5cc1",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Of course, let's do it!",
+    "ts": 1795799246682,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "46d5d7498548912cf9",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Do you play any instrument, Chloe?",
+    "ts": 1795799422285,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a3067ed418bc7d91e3",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "I play guitar, badly 😄 Do you?",
+    "ts": 1795799465600,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f671c68ff74d48c684",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "I play piano from childhood.",
+    "ts": 1795799783434,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9b2ba04f3ea02d9002",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "\"Since childhood\" — nice! Do you have a favourite composer?",
+    "ts": 1795799836830,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fc83b51be6e3d93322",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Chopin, I think. His music is very calm.",
+    "ts": 1795799899142,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4e99084eb0194ef1ad",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Beautiful choice. Could you recommend a piece for me to listen to?",
+    "ts": 1795800169301,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c2af7f120bcb6a7f0a",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Try Nocturne in E flat, it is my favourite.",
+    "ts": 1795800261515,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "332b0b3715a5b6531f",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Adding it to my playlist right now 🎶",
+    "ts": 1795800540209,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "42422072bf1d24aca0",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "I hope you like it!",
+    "ts": 1795800693456,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "792faf17e638ae827f",
+    "conv": "bae95736-28ce-4323-8c9b-159fa1399c1e:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "I'm sure I will.",
+    "ts": 1795800947169,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9b9d34a6fb26f4273d",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "from": "f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Buongiorno Sofia! Oggi ho un esame di italiano.",
+    "ts": 1795959720000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "993bd6f0b9785f29b4",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "text": "In bocca al lupo!",
+    "ts": 1795959908163,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "234770a43036667dec",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "from": "f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Crepi! Ho letto che si risponde così.",
+    "ts": 1795959956583,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "40de8aa04123e85350",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "text": "Esatto, bravissimo! Vedrai che andrà benissimo.",
+    "ts": 1795960071752,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "4f03b404bc08726c05",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "from": "f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Ti racconto tutto stasera.",
+    "ts": 1795960146017,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "77b27802e2e1738b29",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "text": "Aspetto notizie! Ciao ciao 👋",
+    "ts": 1795960320750,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "17b4eae633a84325c4",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "from": "f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Thanks for the practice, Sofia! In my language we say \"Спасибо\" 😊",
+    "ts": 1795960500750,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "8a594edcf606990769",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f3de3809-7ba9-46fd-8b90-f0f8a538eab9",
+    "text": "Anytime, Sergey! Talk soon 👋",
+    "ts": 1795960980750,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "669e5c461e984a10dd",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "こんにちは！今日は日本語のテストがありました。",
+    "ts": 1795968300000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "68b84c536592c6d895",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "お疲れさまでした！どうでしたか？",
+    "ts": 1795968553932,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "41546e088b60badc97",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "ちょっとむずかしかったです。でも、たのしかったです。",
+    "ts": 1795968585037,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "74118a24554b44b5be",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "結果が出たら教えてくださいね。",
+    "ts": 1795968796135,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fe1e8bb0137fadce82",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "はい、そうします。ありがとうございます、Renさん。",
+    "ts": 1795969046683,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "05674a35fc4fa98016",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "どういたしまして！またいつでも話しましょう。",
+    "ts": 1795969161465,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a3a45364675da91eda",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "text": "Thanks for the practice, Ren! In my language we say \"Рахмет\" 😊",
+    "ts": 1795969341465,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3242bfbe64227491d9",
+    "conv": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "a2b553b4-f567-4e6d-9bee-3ebcecdeb092",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "Anytime, Bekzat! Talk soon 👋",
+    "ts": 1795969581465,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "726b7f2db5731348d8",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Noah, I have an English exam next week and I am nervous.",
+    "ts": 1796041800000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3ef9b494552b9f1bd1",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "Don't worry, you'll do fine! What part worries you most?",
+    "ts": 1796042064218,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "27230cd6472087470e",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Speaking. I forget words when I speak.",
+    "ts": 1796042290157,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "baa93b78fbcccb8134",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "Totally normal. When that happens, explain it another way: \"the thing you use to…\" People do it all the time.",
+    "ts": 1796042466637,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "997095d103ba1e5470",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "This is good trick! Can we practice speaking now?",
+    "ts": 1796042742774,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0d8345ee1ffc95d0f9",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "Of course. Describe your morning routine in 3-4 sentences.",
+    "ts": 1796043052893,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3cf6913385d68152dd",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.",
+    "ts": 1796043309968,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b06d5e011a45fe5b39",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "Very clear! Only one fix: \"I arrive at nine\" — no \"am\". Great job!",
+    "ts": 1796043336996,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2a8045587a7c1e6f02",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Thank you so much, Noah! 🙏",
+    "ts": 1796043451023,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "22286b3b4956eee9e8",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "Anytime. Good luck next week!",
+    "ts": 1796043669565,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7cf9af8d07c000d5c3",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "to": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "text": "Thanks for the practice, Noah! In my language we say \"Спасибо\" 😊",
+    "ts": 1796043969565,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "eda175a99bd552fd1d",
+    "conv": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4:5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "from": "1d3e27e2-dfdf-43cc-8997-e12b0c570ce4",
+    "to": "5aafa738-2826-4f4d-9dc2-155437d6d602",
+    "text": "Anytime, Dmitry! Talk soon 👋",
+    "ts": 1796044029565,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "643ea0cc806329e036",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Chloe, I have an English exam next week and I am nervous.",
+    "ts": 1796046900000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a4bf2288ecd3170d56",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Don't worry, you'll do fine! What part worries you most?",
+    "ts": 1796047199294,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "17eeaecff6cec4ad1d",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Qual è il tuo piatto preferito, Chiara?",
+    "ts": 1796047500000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3b654229fd48e3549d",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Speaking. I forget words when I speak.",
+    "ts": 1796047501054,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a01054bb7b895eead6",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Totally normal. When that happens, explain it another way: \"the thing you use to…\" People do it all the time.",
+    "ts": 1796047637352,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2d0ea4c03083925f6f",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "This is good trick! Can we practice speaking now?",
+    "ts": 1796047708502,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0e26e2ef43e7860c11",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Sicuramente la lasagna della nonna! E il tuo?",
+    "ts": 1796047758690,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b4a7f01f52e0feec84",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Of course. Describe your morning routine in 3-4 sentences.",
+    "ts": 1796047761391,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3332b6889b29d3d199",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Mi piace molto la pizza margherita.",
+    "ts": 1796047817873,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "71851cf763a932ee90",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.",
+    "ts": 1796047854077,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9bc1841a316dcae16e",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Classica e sempre buona! Sai che in Italia non si mette l'ananas? 😂",
+    "ts": 1796047880489,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c44d8872b8f3ec4188",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Lo so, lo so! Non lo faccio mai.",
+    "ts": 1796048021486,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "aee7a447729782137a",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Very clear! Only one fix: \"I arrive at nine\" — no \"am\". Great job!",
+    "ts": 1796048093209,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "00db524b63004a0816",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Bravo! Un'altra regola: il cappuccino si beve solo la mattina.",
+    "ts": 1796048198065,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0be7b2fe5771fd761f",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Thank you so much, Chloe! 🙏",
+    "ts": 1796048256986,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fbcf44068901d3ce2a",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Davvero? Io lo bevo anche dopo cena!",
+    "ts": 1796048418424,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ffab64a94c4f41330f",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Anytime. Good luck next week!",
+    "ts": 1796048553011,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c1cfb9541c3eabd687",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Allora al bar ti guarderebbero male 😄",
+    "ts": 1796048576838,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a597b029d5b15e269a",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "to": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "text": "Thanks for the practice, Chloe! In my language we say \"Спасибо\" 😊",
+    "ts": 1796048793011,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "73c69f1444bacec93b",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Ahah, imparo qualcosa di nuovo ogni giorno!",
+    "ts": 1796048810322,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "da043c278940d8f1e3",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "to": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "text": "Thanks for the practice, Chiara! In my language we say \"ありがとう\" 😊",
+    "ts": 1796049110322,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "b347e56127c72a6111",
+    "conv": "dae39b0d-b19b-4070-9fd1-10a34d03a758:fe0f0759-424f-49a7-a528-d09209bec016",
+    "from": "fe0f0759-424f-49a7-a528-d09209bec016",
+    "to": "dae39b0d-b19b-4070-9fd1-10a34d03a758",
+    "text": "Anytime, Ivan! Talk soon 👋",
+    "ts": 1796049153011,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "11a2de44c6ee7df4a3",
+    "conv": "02349685-cea1-4d85-a50f-a8bb2dcbbd98:bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "from": "bae95736-28ce-4323-8c9b-159fa1399c1e",
+    "to": "02349685-cea1-4d85-a50f-a8bb2dcbbd98",
+    "text": "Anytime, Mio! Talk soon 👋",
+    "ts": 1796049350322,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "5840c22a916716d64a",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "64295865-b977-4712-8729-07d546a8ff22",
+    "text": "Hey Madina, how was your weekend?",
+    "ts": 1796050080000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e88e849fcbafed0e62",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "64295865-b977-4712-8729-07d546a8ff22",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Hi Jack! It was good. On Saturday I go to the mountains with my friends.",
+    "ts": 1796050372096,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "fba36e08bdc1166caf",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "64295865-b977-4712-8729-07d546a8ff22",
+    "text": "Sounds amazing! Quick note: \"I went to the mountains\" — \"go\" is irregular: go, went, gone.",
+    "ts": 1796050470385,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "245758662b675ad2ca",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "64295865-b977-4712-8729-07d546a8ff22",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Ah, I went to the mountains. We were walking five hours!",
+    "ts": 1796050543110,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "722c974d793364fe86",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "64295865-b977-4712-8729-07d546a8ff22",
+    "text": "Five hours, wow! You could also say \"we walked for five hours\". Was the weather nice?",
+    "ts": 1796050683121,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b4d64db12dcdeb775f",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "64295865-b977-4712-8729-07d546a8ff22",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Yes, sunny but very cold in the top.",
+    "ts": 1796050869208,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "dec10ef8e868a4c92e",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "64295865-b977-4712-8729-07d546a8ff22",
+    "text": "\"At the top\" 🙂 Did you take photos?",
+    "ts": 1796050972027,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8880402a5bd091e590",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "64295865-b977-4712-8729-07d546a8ff22",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Of course! I will send you one later.",
+    "ts": 1796051167572,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a2bc81c2429cec3dcc",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "64295865-b977-4712-8729-07d546a8ff22",
+    "text": "Please do! I'd love to see it.",
+    "ts": 1796051208422,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3a5bebf8536da17984",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "64295865-b977-4712-8729-07d546a8ff22",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Thanks for the practice, Jack! In my language we say \"Рахмет\" 😊",
+    "ts": 1796051688422,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1b765c43fc569ddfe3",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:64295865-b977-4712-8729-07d546a8ff22",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "64295865-b977-4712-8729-07d546a8ff22",
+    "text": "Anytime, Madina! Talk soon 👋",
+    "ts": 1796051808422,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "8894abf3633a76c8eb",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "Hey Haruka, how was your weekend?",
+    "ts": 1796058480000,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "5a4dd10d1251f8cadd",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Hi Jack! It was good. On Saturday I go to the mountains with my friends.",
+    "ts": 1796058736672,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d62be95a76b92aa2f1",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "Sounds amazing! Quick note: \"I went to the mountains\" — \"go\" is irregular: go, went, gone.",
+    "ts": 1796058775208,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1f064c8a976fdc3fa1",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Ah, I went to the mountains. We were walking five hours!",
+    "ts": 1796058857431,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "be68764dfcaa1c2525",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "Five hours, wow! You could also say \"we walked for five hours\". Was the weather nice?",
+    "ts": 1796059065376,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3b5f04c4a4c4f33f81",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Yes, sunny but very cold in the top.",
+    "ts": 1796059235639,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f16f2ed4adb884d820",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "\"At the top\" 🙂 Did you take photos?",
+    "ts": 1796059498112,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9978fa5ca564c64487",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Of course! I will send you one later.",
+    "ts": 1796059649368,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cae7fb2e9e945327a4",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "Please do! I'd love to see it.",
+    "ts": 1796059872451,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d0efa3c029e11407b5",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+    "ts": 1796060052451,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "62d70e1710e5cde75b",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "Of course, let's do it!",
+    "ts": 1796060112451,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c43caa526fcd411c95",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "こんにちは！今日は日本語のテストがありました。",
+    "ts": 1796060418589,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0548b4ac39ce8200ab",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "お疲れさまでした！どうでしたか？",
+    "ts": 1796060626686,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "b3fab7970565bbd915",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "ちょっとむずかしかったです。でも、たのしかったです。",
+    "ts": 1796060885642,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2afe9c0f4c3f34924d",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "結果が出たら教えてくださいね。",
+    "ts": 1796061147421,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0c45515bd5e43a935a",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "to": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "text": "はい、そうします。ありがとうございます、Harukaさん。",
+    "ts": 1796061302446,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bcd1723a3cc986b292",
+    "conv": "598c75d3-e8c6-4e82-af0e-3f442f42c10c:920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "from": "920d8ac3-fc60-495e-9dd2-75afc4a9360b",
+    "to": "598c75d3-e8c6-4e82-af0e-3f442f42c10c",
+    "text": "どういたしまして！またいつでも話しましょう。",
+    "ts": 1796061452773,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9b8edc070e1feb81f2",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Grace, can you recommend me a film in English for practice?",
+    "ts": 1796088479576,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "7e8035f345fceccb53",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?",
+    "ts": 1796088628546,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e51b3a704059f83027",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "I like comedy. But I don't understand when they speak fast.",
+    "ts": 1796088701657,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2139d3321377d2bf24",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "Yukiさんの趣味は何ですか？",
+    "ts": 1796088925997,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "400b8dd6fe509b977d",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.",
+    "ts": 1796088965094,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "6f07ff877fb5106fe9",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "私の趣味は写真と散歩です。Bekzatさんは？",
+    "ts": 1796089078960,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "21f6fd980683e1b837",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "わたしのしゅみは音楽をききます。",
+    "ts": 1796089164771,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "04868c02c04481be6c",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "「音楽を聞くことです」と言うと、もっと自然ですよ。",
+    "ts": 1796089208178,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d38090ce56a202e96c",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "おはようございます！",
+    "ts": 1796089223663,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "e764aa4aa81328bd8e",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Shadowing, I will try. Which series is good?",
+    "ts": 1796089263069,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f2cdb97b6ad349d700",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "\"Friends\" is a classic for learners, the language is everyday and clear.",
+    "ts": 1796089298380,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "3879f1d2d923866153",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "音楽を聞くことです。ありがとうございます！",
+    "ts": 1796089429279,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bcb0d6e08b57074a6d",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Grace, can you recommend me a film in English for practice?",
+    "ts": 1796089444772,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "9e61d77a0d74901147",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "おはようございます！今日は早いですね。",
+    "ts": 1796089498614,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "f1cd36a663065de844",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "どんな音楽が好きですか？",
+    "ts": 1796089577697,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "d2f6c85ee43c0f56de",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Thanks! Tonight I watch first episode.",
+    "ts": 1796089592326,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "cd25921f7b561123c7",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "はい、毎朝六時に起きます。そして、コーヒーを飲みます。",
+    "ts": 1796089595732,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2c538f5b4956eb4009",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?",
+    "ts": 1796089748235,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "66a508fb73556e80d4",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "素晴らしいです！「六時に起きます」はとても自然ですよ。",
+    "ts": 1796089749992,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "19db486d3d248149ca",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "I like comedy. But I don't understand when they speak fast.",
+    "ts": 1796089793397,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "34ed0d983f5c28bed0",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "ロックとジャズが好きです。",
+    "ts": 1796089794047,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "734c93795fa5b0837f",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "\"I'll watch the first episode tonight.\" Let me know how it goes!",
+    "ts": 1796089821278,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "dd6c349b19a2673da2",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.",
+    "ts": 1796089855590,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "98a4620a8a6ce10bae",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Shadowing, I will try. Which series is good?",
+    "ts": 1796089897133,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "0c9d7ea387771948c9",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "仕事の前に、30分日本語を勉強します。",
+    "ts": 1796089922544,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c0ac04626604e8ae28",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Shall we switch to Italian now? Now it's my turn to practise 😄",
+    "ts": 1796089941278,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "245d7aa815a6a09174",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "いいですね！私もジャズが好きです。",
+    "ts": 1796089964858,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8ec7d9022e6c72a96b",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "すごい！毎日続けるのが大事ですよ。",
+    "ts": 1796090168385,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "a36b718cc1ccc577fd",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "\"Friends\" is a classic for learners, the language is everyday and clear.",
+    "ts": 1796090170803,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "31eaf776219b34e4e8",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Of course, let's do it!",
+    "ts": 1796090181278,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "229e018dda43132fa6",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "こんど、おすすめのバンドをおしえてください。",
+    "ts": 1796090273193,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "81f30c84db7b5fb71f",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Buongiorno Sofia! Oggi ho un esame di italiano.",
+    "ts": 1796090290456,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "883fa5c3df292afd75",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "In bocca al lupo!",
+    "ts": 1796090376727,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "40a4fa2b9a7e9145a9",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Thanks! Tonight I watch first episode.",
+    "ts": 1796090391568,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2602ea0065bf0b50d3",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "もちろん！",
+    "ts": 1796090395187,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "bf58367e24f28ee019",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "ありがとうございます。きょうもがんばります。",
+    "ts": 1796090404883,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "c954c68d4754ec8851",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Crepi! Ho letto che si risponde così.",
+    "ts": 1796090467358,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "13b0242024b7387959",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "\"I'll watch the first episode tonight.\" Let me know how it goes!",
+    "ts": 1796090575187,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "42d46c479b0bd7d9d7",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "私もがんばります！",
+    "ts": 1796090575187,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1dfc55ddc0fdbd2812",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Esatto, bravissimo! Vedrai che andrà benissimo.",
+    "ts": 1796090750873,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "2d25523cd2b85c2e4a",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "to": "614344cf-3d72-418b-b548-055114301b8a",
+    "text": "Thanks for the practice, Yuki! In my language we say \"Рахмет\" 😊",
+    "ts": 1796090815187,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "1867ae617cd198827c",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "text": "Ti racconto tutto stasera.",
+    "ts": 1796090886381,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "8a722f96bff34c2451",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "to": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "text": "Thanks for the practice, Takumi! 😊",
+    "ts": 1796090935187,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "683166e7a3b0454af0",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Thanks for the practice, Grace! In my language we say \"Рахмет\" 😊",
+    "ts": 1796090995187,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "10bf318c62c9be8084",
+    "conv": "ee5d4a83-50e5-467a-a62d-6c74040f50cb:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "ee5d4a83-50e5-467a-a62d-6c74040f50cb",
+    "to": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "text": "Aspetto notizie! Ciao ciao 👋",
+    "ts": 1796091115187,
+    "read": true,
+    "demo": true
+  },
+  {
+    "id": "ca55aaadca9ab18066",
+    "conv": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f:f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "from": "f2fc9fa8-2463-4da0-9654-0c7632a50e0d",
+    "to": "3e1dbfdf-1de6-4633-b91b-9cea7f6b438f",
+    "text": "Anytime, Timur! Talk soon 👋",
+    "ts": 1796091115187,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "2680f221338d4efa7b",
+    "conv": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9:32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "from": "32ace60b-94cf-4109-aa9e-50c34a947a36",
+    "to": "1c9c1c73-5bf7-4049-815f-19bf6073e4a9",
+    "text": "Anytime, Liam! Talk soon 👋",
+    "ts": 1796091115187,
+    "read": false,
+    "demo": true
+  },
+  {
+    "id": "6a7939176059250dc5",
+    "conv": "614344cf-3d72-418b-b548-055114301b8a:fefca4dc-6754-4931-be36-e16cbc442c20",
+    "from": "614344cf-3d72-418b-b548-055114301b8a",
+    "to": "fefca4dc-6754-4931-be36-e16cbc442c20",
+    "text": "Anytime, Bekzat! Talk soon 👋",
+    "ts": 1796091115187,
+    "read": true,
+    "demo": true
+  }
+]
