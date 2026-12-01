@@ -4,3 +4,18 @@ body,
 .page_banner,.page_section,
 .language,.courses,.instructors,.events,.blog{background:#f8f8f8 url(../images/courses_pattern.svg) repeat}
 .pc_section,.rv_section{background:transparent}
+
+/* Top nav: scroll sideways instead of being clipped (shared by every page) */
+.main_nav_contaner
+{
+	min-width: 0;
+	max-width: calc(100% - 350px); /* stop before the search form overlay */
+	flex: 0 1 auto;
+	overflow-x: auto;
+	overflow-y: hidden;
+	white-space: nowrap;
+	-webkit-overflow-scrolling: touch;
+}
+.main_nav_contaner::-webkit-scrollbar { height: 6px; }
+.main_nav_contaner::-webkit-scrollbar-track { background: rgba(0,0,0,0.06); border-radius: 3px; }
+.main_nav_contaner::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.25); border-radius: 3px; }
