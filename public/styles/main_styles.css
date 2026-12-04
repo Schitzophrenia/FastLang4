@@ -471,7 +471,22 @@ section
 
 .main_nav_contaner
 {
-
+	min-width: 0;
+	flex: 0 1 auto;
+	overflow-x: auto;
+	overflow-y: hidden;
+	white-space: nowrap;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: thin;
+}
+.main_nav_contaner::-webkit-scrollbar
+{
+	height: 4px;
+}
+.main_nav_contaner::-webkit-scrollbar-thumb
+{
+	background: rgba(0,0,0,0.25);
+	border-radius: 2px;
 }
 .main_nav,
 .user
